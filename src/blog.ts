@@ -20,7 +20,7 @@ const blogs: Blog[] = [
     title: "My Dog",
     date: "2025-10-08",
     description: "Appreciation for my dog",
-    image: "./yellow-flower.jpg",
+    image: "./luna.jpg",
     imageAlt: "My dog",
     slug: "my-dog",
   },
@@ -28,8 +28,31 @@ const blogs: Blog[] = [
 
 const blogContainer = document.getElementById("blog-container");
 
-blogs.forEach((blog) => {
-  const image = document.createElement("img");
-  image.src = blog.image;
-  image.alt = blog.imageAlt;
-});
+if (blogContainer) {
+  blogs.forEach((blog) => {
+    const blogDiv = document.createElement("div");
+    blogDiv.className = "blog-post";
+
+    const blogLink = document.createElement("a");
+    blogLink.href = `blogs/${blog.slug}.html`;
+    blogLink.className = "blog-link";
+
+    const image = document.createElement("img");
+    image.src = blog.image;
+    image.alt = blog.imageAlt;
+    image.className = "blog-image";
+
+    const title = document.createElement("h1");
+    title.textContent = blog.title;
+
+    const desc = document.createElement("p");
+    desc.textContent = blog.description;
+
+    blogDiv.appendChild(title);
+    blogDiv.appendChild(image);
+    blogDiv.appendChild(desc);
+
+    blogLink.appendChild(blogDiv);
+    blogContainer.appendChild(blogLink);
+  });
+}
