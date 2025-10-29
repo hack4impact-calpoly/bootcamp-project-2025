@@ -10,8 +10,9 @@ export default function BlogPreview(props: Blog) {
         <Image
           src={props.image}
           alt={props.imageAlt}
-          width={500}
-          height={300}
+          width="500"
+          height="300"
+          style={{ width: "100%", height: "auto" }}
           className={styles.blogImage}
         />
         <h3 className={styles.blogTitle}>{props.title}</h3>

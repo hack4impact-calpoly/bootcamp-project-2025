@@ -29,8 +29,9 @@ export default function BlogPostPage({ params }: BlogPageProps) {
       <Image
         src={blog.image}
         alt={blog.imageAlt}
-        width={600}
-        height={400}
+        width="500"
+        height="300"
+        style={{ width: "100%", height: "auto" }}
         className={styles.blogImage}
       />
 

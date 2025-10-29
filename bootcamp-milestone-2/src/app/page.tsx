@@ -13,6 +13,7 @@ export default function Home() {
               alt="Profile Picture"
               width="375"
               height="300"
+              style={{ width: "100%", height: "auto" }}
             />
           </div>
 
