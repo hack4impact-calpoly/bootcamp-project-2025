@@ -1,0 +1,451 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap');
+
+:root {
+  --cream: #fefaf6;
+  --beige: #f5e1c0;
+  --orange: #f4a261;
+  --darkgray: #2f2f2f;
+  --brown: #a9745d;
+  --white: rgb(255, 255, 255);
+  --strawberry: #d84f4f;
+  --lightpink: #f9b5b5;
+  --matcha: #5f7b1d;
+  --lightgreen: #bac67a;
+  --darkgreen: #476320;
+  --gaegu: "Gaegu";
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--darkgray);
+  font-family: var(--gaegu);
+  position: relative;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+main {
+  padding: 0 20px 40px 20px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border: 2px dashed var(--beige);
+  border-radius: 12px;
+  background-color: var(--cream);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.page-title {
+  display: flex;
+  justify-content: center;
+  font-size: 45px;
+  font-family: var(--gaegu);
+}
+
+h1, h2, h3 {
+  color: #a9745d;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.navbar {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 7%;
+  z-index: 10;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+
+  background-color: var(--darkgray);
+  color: var(--white);
+  padding: 12px 24px;
+
+  border-bottom: 3px solid var(--brown);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  right: 30px;
+  list-style: none;
+}
+
+.navbar a {
+  color: var(--white);
+  font-weight: 600;
+  margin: 0 12px;
+  text-decoration: none;
+  letter-spacing: 2px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar a:hover {
+  background-color: var(--orange);
+  color: var(--darkgray);
+  transform: scale(1.05);
+}
+
+.navbar a:active {
+  color: var(--brown);
+}
+
+.logo a {
+  font-family:serif;
+}
+
+.logo a:hover {
+  text-decoration: None;
+}
+
+/* removed css for footer b/c its alr in the footer.module.css*/
+
+form {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  background-color: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 18px;
+  color: var(--brown);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid var(--beige);
+  border-radius: 6px;
+  font-family: var(--gaegu);
+  font-size: 16px;
+  background-color: var(--cream);
+  resize: none;
+}
+
+button,
+input[type="submit"] {
+  background-color: var(--orange);
+  color: var(--darkgray);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: var(--cream);
+  color: var(--darkgray);
+  font-weight: 100;
+}
+
+.project {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  background-color: var(--cream);
+  border: 1px solid var(--orange);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 900px;
+  gap: 20px;
+}
+
+.item-link {
+  width: 70%;
+}
+
+.project-image {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px;
+  background-color: var(--cream);
+  border-radius: 8px;
+}
+
+.project-details a {
+  color: var(--darkgray);
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 16px;
+}
+
+.project-details a:hover {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+.project-details {
+  font-weight: lighter;
+}
+
+.project-name {
+  font-family: var(--gaegu);
+  font-weight: bold;
+  font-size: 20px;
+  color: var(--darkgray);
+  margin-bottom: 10px
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: var(--cream);
+  border: 1px solid var(--orange);
+  border-radius: 5px;
+}
+
+.about-image img {
+  max-width: 300px;
+  border-radius: 3px;
+}
+
+.about-text {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.about-text h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/*format for blog.html*/
+.blog-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: var(--cream);
+}
+
+.post {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  background-color: var(--white);
+  border: 2px dashed var(--beige);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.post img {
+  width: 45%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.post h1, h2 {
+  color: var(--brown);
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.post p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--brown);
+}
+
+/*format for the strawberry recipe blog*/
+.strawberry {
+  max-width: 800px;
+  background-color: var(--white);
+  margin: 48px auto;
+  padding: 48px 64px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: var(--gaegu);
+  color: var(--brown);
+  line-height: 1.7;
+}
+
+.strawberry .page-title {
+  color: var(--strawberry);
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.strawberry .date {
+  text-align: center;
+  color: var(--lightpink);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.strawberry img {
+  display: block;
+  margin: 0 auto;
+  border: 4px dashed var(--lightpink);
+  border-radius: 25px;
+  width: 70%;
+  height: auto;
+}
+
+.strawberry .content {
+  text-align: center;
+  margin: 24px;
+  font-size: 16px;
+  color: var(--brown);
+}
+
+.strawberry h2 {
+  color: var(--strawberry);
+  font-size: 20px;
+  margin-top: 16px;
+  border-bottom: 2px solid var(--lightpink);
+  display: inline-block;
+}
+
+.strawberry ul {
+  list-style-type: circle;
+  margin-left: 16px;
+  color: var(--brown);
+}
+
+.strawberry li {
+  margin: 6px 0;
+}
+
+/*format for the matcha recipe blog*/
+.matcha {
+  max-width: 800px;
+  background-color: var(--white);
+  margin: 48px auto;
+  padding: 48px 64px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: var(--gaegu);
+  color: var(--darkgreen);
+  line-height: 1.7;
+}
+
+.matcha .page-title {
+  color: var(--matcha);
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.matcha .date {
+  text-align: center;
+  color: var(--lightgreen);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.matcha img {
+  display: block;
+  margin: 0 auto;
+  border: 4px dashed var(--lightgreen);
+  border-radius: 25px;
+  width: 70%;
+  height: auto;
+}
+
+.matcha .content {
+  text-align: center;
+  margin: 24px;
+  font-size: 16px;
+  color: var(--darkgreen);
+}
+
+.matcha h2 {
+  color: var(--matcha);
+  font-size: 20px;
+  margin-top: 16px;
+  border-bottom: 2px solid var(--lightgreen);
+  display: inline-block;
+}
+
+.matcha ul {
+  list-style-type: circle;
+  margin-left: 16px;
+  color: var(--darkgreen);
+}
+
+.matcha li {
+  margin: 6px 0;
+}
+
+/*format for resume, specifically the headings*/
+h1.page-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--brown);
+}
+
+h2.section-title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-top: 32px;
+  color: var(--brown);
+  border-bottom: 2px solid var(--brown);
+  display: inline-block;
+}
+
+h3.entry-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 1px;
+  color: var(--brown);
+  border-bottom: 2px solid var(--brown);
+  display: inline-block;
+}
+
+ul.entry-description,
+ul.course-list,
+ul.skill-list {
+  list-style-type: disc;
+  padding-left: 20px;
+}
