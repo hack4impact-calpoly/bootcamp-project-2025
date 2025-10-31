@@ -1,0 +1,5 @@
+/node_modules
+.DS_Store
+dist/
+
+bootcamp-milestone-1/node_modules
