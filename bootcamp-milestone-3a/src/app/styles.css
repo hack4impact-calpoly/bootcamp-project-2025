@@ -671,61 +671,49 @@ a[download]:hover {
 	text-align: left;
 	max-width: 100%;
 	margin-bottom: 1.5rem;
+	color: var(--text-secondary);
+	font-size: 1.05rem;
 }
 
 .post-content h2 {
-	margin-top: 2rem;
+	font-size: 1.8rem;
+	font-weight: 700;
+	margin-top: 2.5rem;
 	margin-bottom: 1rem;
+	color: var(--text-primary);
+	border-bottom: 2px solid var(--accent-blue);
+	padding-bottom: 0.5rem;
+}
+
+.post-content h3 {
+	font-size: 1.4rem;
+	font-weight: 600;
+	margin-top: 2rem;
+	margin-bottom: 0.8rem;
 	color: var(--text-primary);
 }
 
 .post-content ul {
 	margin-left: 2rem;
-	margin-bottom: 1rem;
+	margin-bottom: 1.5rem;
 }
 
 .post-content li {
-	margin-bottom: 0.5rem;
+	margin-bottom: 0.8rem;
 	color: var(--text-secondary);
+	line-height: 1.6;
 }
 
 .post-content a {
 	color: var(--accent-blue);
 	text-decoration: none;
 	font-weight: 500;
+	transition: color 0.3s ease;
 }
 
 .post-content a:hover {
 	text-decoration: underline;
-}
-
-.back-link {
-	display: inline-block;
-	margin-top: 3rem;
-	color: var(--accent-blue);
-	text-decoration: none;
-	font-weight: 500;
-}
-
-.back-link:hover {
-	text-decoration: underline;
-}
-
-/* Blog Tags */
-.post-tags {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.5rem;
-	margin-top: 1rem;
-}
-
-.tag {
-	background: var(--bg-secondary);
-	color: var(--text-secondary);
-	padding: 0.25rem 0.75rem;
-	border-radius: 12px;
-	font-size: 12px;
-	font-weight: 500;
+	color: #1a6ec7;
 }
 
 /* Camera Blog Page */
