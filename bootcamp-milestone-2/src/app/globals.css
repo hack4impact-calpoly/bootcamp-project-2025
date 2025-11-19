@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Radley:ital@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+    /* colors */
+    --color-theme-gray: #6b7d7d;
+    --color-theme-succulent: #8EAF9D;
+    --color-theme-dark-succ: #7D968D;
+    --color-tiffany-blue: #A6D8D4;
+
+    /* fonts */
+    --font-title: "Radley", serif;
+
+    /* animations */
+    --animate-rock: rock 10s ease-in-out infinite;
+    @keyframes rock {
+    0%,
+    100% {
+      transform: rotate(-1deg);
+    }
+    50% {
+      transform: rotate(2deg);
+    }
+  }
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
