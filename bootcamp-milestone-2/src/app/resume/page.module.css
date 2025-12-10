@@ -1,0 +1,73 @@
+/* Main container for the page */
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: "Inter", sans-serif;
+  background-color: #f3f6fa; 
+  color: #2c3e50; 
+  line-height: 1.6;
+}
+
+/* Page title */
+.pageTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #3f5f8c; 
+}
+
+/* Section titles */
+.sectionTitle {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #3f5f8c; 
+  border-bottom: 2px solid #6c8ebf; 
+  padding-bottom: 5px;
+}
+
+/* Individual entries  */
+.entry {
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: #ffffff; 
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(63, 95, 140, 0.1); 
+}
+
+/* Entry title  */
+.entryTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+/* Entry details  */
+.entryInfo {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+/* Entry description  */
+.entryDescription {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+
+
+/* Footer styling */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  color: #2c3e50;
+  border-top: 1px solid #ddd;
+}
+
+
