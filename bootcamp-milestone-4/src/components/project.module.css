@@ -1,0 +1,219 @@
+/* Modern Professional Portfolio Layout */
+.projectCard {
+  width: 100%;
+  max-width: 1100px;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 32, 39, 0.98) 0%,
+    rgba(20, 40, 50, 0.95) 100%
+  );
+  border: 2px solid #00ffea;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 255, 234, 0.15),
+    inset 0 0 30px rgba(0, 255, 234, 0.05);
+  position: relative;
+}
+
+.projectCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+      circle at 20% 50%,
+      rgba(0, 255, 234, 0.03) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(0, 114, 255, 0.03) 0%,
+      transparent 50%
+    );
+  pointer-events: none;
+}
+
+.projectCard:hover {
+  border-color: #fff;
+  box-shadow: 0 6px 30px rgba(0, 255, 234, 0.3),
+    inset 0 0 40px rgba(0, 255, 234, 0.08);
+  transform: translateY(-2px);
+}
+
+.projectContent {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+}
+
+.imageLink {
+  flex-shrink: 0;
+  display: block;
+}
+
+.projectImage {
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #00ffea;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 255, 234, 0.2);
+}
+
+.imageLink:hover .projectImage {
+  transform: scale(1.03);
+  border-color: #fff;
+  box-shadow: 0 6px 20px rgba(0, 255, 234, 0.4);
+}
+
+.projectInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: space-between;
+  min-height: 220px;
+}
+
+.projectName {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #00ffea;
+  margin: 0 0 4px 0;
+  font-family: "Orbitron", monospace;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 10px rgba(0, 255, 234, 0.3);
+}
+
+.projectDescription {
+  font-size: 1rem;
+  color: #e0eafc;
+  margin: 0;
+  line-height: 1.7;
+  font-family: "Share Tech Mono", monospace;
+}
+
+.projectActions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.projectLink {
+  display: inline-block;
+  color: #232526;
+  background: linear-gradient(90deg, #00ffea 0%, #0072ff 100%);
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: "Orbitron", monospace;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.projectLink:hover {
+  background: linear-gradient(90deg, #0072ff 0%, #00ffea 100%);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.commentsToggle {
+  background: transparent;
+  border: 1px solid rgba(0, 255, 234, 0.4);
+  color: #00ffea;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-family: "Share Tech Mono", monospace;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.commentsToggle:hover {
+  background: rgba(0, 255, 234, 0.1);
+  border-color: rgba(0, 255, 234, 0.6);
+}
+
+/* Comments Section */
+.commentsSection {
+  border-top: 1px solid rgba(0, 255, 234, 0.2);
+  padding: 20px 24px;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 32, 39, 0.6) 0%,
+    rgba(20, 40, 50, 0.5) 100%
+  );
+  position: relative;
+  z-index: 1;
+}
+
+.commentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.commentsList::-webkit-scrollbar {
+  width: 4px;
+}
+
+.commentsList::-webkit-scrollbar-track {
+  background: rgba(15, 32, 39, 0.5);
+  border-radius: 10px;
+}
+
+.commentsList::-webkit-scrollbar-thumb {
+  background: #00ffea;
+  border-radius: 10px;
+}
+
+.commentsList::-webkit-scrollbar-thumb:hover {
+  background: #fff;
+}
+
+.noComments {
+  font-family: "Share Tech Mono", monospace;
+  font-size: 0.85rem;
+  color: #b2ebf2;
+  font-style: italic;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projectContent {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .projectImage {
+    width: 100%;
+    height: 200px;
+  }
+
+  .projectActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .projectLink,
+  .commentsToggle {
+    width: 100%;
+    text-align: center;
+  }
+}
