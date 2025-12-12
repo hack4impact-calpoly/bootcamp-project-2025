@@ -1,0 +1,89 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# Yarn Berry (PnP)
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build outputs
+dist/
+build/
+*.min.js
+*.min.css
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Certificates
+*.pem
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+
+# TypeScript build outputs
+src/*.d.ts
+src/*.d.ts.map
+src/*.js.map
+dist/*.map
+dist/*.d.ts
+
+bootcamp-milestone-1/
+bootcamp-milestone-2/
+
+# Next.js build outputs
+.next/
+out/
+.vercel/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.pnp
+.pnp.*
+
+# Archived milestone folder
+bootcamp-milestone-3/
